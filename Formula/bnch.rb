@@ -5,21 +5,21 @@
 class Bnch < Formula
   desc "Bench47 CLI and Dispatch runner: team skills for your agents, and jobs on your machines"
   homepage "https://bench47.com"
-  version "0.31.4"
+  version "0.33.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.bench47.com/bnch/releases/0.31.4/bnch_darwin_amd64.tar.gz"
-      sha256 "c208495c296f7276e3bf8ec611fed567bf1605a2d1d3bff92e1b9a87e4ab2c7b"
+      url "https://get.bench47.com/bnch/releases/0.33.0/bnch_darwin_amd64.tar.gz"
+      sha256 "d00baf7f80096905aa4a7a7471e5b98e0d8349fe36479998e1b5092731d427ba"
 
       define_method(:install) do
         bin.install "bnch"
       end
     end
     if Hardware::CPU.arm?
-      url "https://get.bench47.com/bnch/releases/0.31.4/bnch_darwin_arm64.tar.gz"
-      sha256 "a0e368310e36ac1b055cc317ab61b6b2f367c39f29fb5866366778e88849d2b4"
+      url "https://get.bench47.com/bnch/releases/0.33.0/bnch_darwin_arm64.tar.gz"
+      sha256 "908a86e13a228dc2182e86e43886f781fa42911be8cc30daa073b9afea6e2482"
 
       define_method(:install) do
         bin.install "bnch"
@@ -29,15 +29,15 @@ class Bnch < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://get.bench47.com/bnch/releases/0.31.4/bnch_linux_amd64.tar.gz"
-      sha256 "66885074f0f6aefbbf53bc23eb8e0d140e3d578df6fbac025ad49dfd31332e62"
+      url "https://get.bench47.com/bnch/releases/0.33.0/bnch_linux_amd64.tar.gz"
+      sha256 "7999d5eeb9ab85f13baf5080f49f62d35aa5e6701b9803219e00f906b197e7aa"
       define_method(:install) do
         bin.install "bnch"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://get.bench47.com/bnch/releases/0.31.4/bnch_linux_arm64.tar.gz"
-      sha256 "bf48f37fbfa606d7bc668c4bee9a78a3b891ede9b7a57a3db966da0361252a7b"
+      url "https://get.bench47.com/bnch/releases/0.33.0/bnch_linux_arm64.tar.gz"
+      sha256 "3d7f6ef39552e92cb3761a623d5a07a247060019543c281a241f8a4691ad0286"
       define_method(:install) do
         bin.install "bnch"
       end
